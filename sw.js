@@ -1,5 +1,5 @@
 // Polaris service worker: keeps the app opening with no network.
-const CACHE = "polaris-v7";
+const CACHE = "polaris-v8";
 const SHELL = ["./", "index.html", "app.js", "config.js", "manifest.webmanifest", "pro.mp3", "icons/icon-192.png", "icons/icon-512.png"];
 const CDN = ["cdnjs.cloudflare.com", "cdn.jsdelivr.net", "fonts.googleapis.com", "fonts.gstatic.com"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
